@@ -5,9 +5,44 @@
         <title>Hello, World!</title>
         <link rel="stylesheet" href="./css/site.css" />
         <link rel="stylesheet" href="./css/style.css" />
+        <link rel="stylesheet" href="./css/util.css" />
     </head>
     <body>
-        <h1 id="hello"></h1>
+        <div data-page="landing">
+            <h1>Landing Page</h1>
+            <button data-btn="story">Let's go!</button>
+        </div>
+        <div data-page="story" hidden>
+            <h1>Story Page</h1>
+            <button data-btn="quiz">Start quiz!</button>
+        </div>
+        <div data-page="quiz" hidden>
+            <fieldset>
+                <legend id="question">1. What's your favorite color?</legend>
+                <div class="flex-column">
+                    <label>
+                        <input type="radio" data-choice="choice1" value="1" />
+                        <span data-label="choice1">Red</span>
+                    </label>
+                    <label>
+                        <input type="radio" data-choice="choice2" value="2" />
+                        <span data-label="choice2">Green</span>
+                    </label>
+                    <label>
+                        <input type="radio" data-choice="choice3" value="3" />
+                        <span data-label="choice3">Blue</span>
+                    </label>
+                    <label>
+                        <input type="radio" data-choice="choice4" value="4" />
+                        <span data-label="choice4">Yellow</span>
+                    </label>
+                </div>
+            </fieldset>
+            <button id="next-btn">Next</button>
+            <button id="prev-btn" hidden>Previous</button>
+            <button id="clear-btn">Clear selection</button>
+            <button data-btn="landing">Home</button>
+        </div>
     </body>
     <script src="./js/app.js"></script>
 </html>
