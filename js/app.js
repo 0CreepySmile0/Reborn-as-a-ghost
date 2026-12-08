@@ -49,7 +49,7 @@ nextBtn.addEventListener("click", () => {
         return;
     }
     prevBtn.hidden = questionIdx === 0;
-    allChoices.forEach(choice => {choice.checked = false;});
+    allChoices.forEach(choice => {choice.checked = choice.value === answers[questionIdx];});
     document.getElementById("question").innerText = `${questionIdx + 1}. ${items[questionIdx].question}`;
     allLabels.forEach(label => {
         label.innerText = items[questionIdx][label.dataset.label];
@@ -63,7 +63,7 @@ prevBtn.addEventListener("click", () => {
         return;
     }
     prevBtn.hidden = questionIdx === 0;
-    allChoices.forEach(choice => {choice.checked = false;});
+    allChoices.forEach(choice => {choice.checked = choice.value === answers[questionIdx];});
     document.getElementById("question").innerText = `${questionIdx + 1}. ${items[questionIdx].question}`;
     allLabels.forEach(label => {
         label.innerText = items[questionIdx][label.dataset.label];
