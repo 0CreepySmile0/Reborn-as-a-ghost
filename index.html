@@ -8,41 +8,59 @@
         <link rel="stylesheet" href="./css/util.css" />
     </head>
     <body>
-        <div data-page="landing">
-            <h1>Landing Page</h1>
-            <button id="lets-go-btn" data-btn="story">Let's go!</button>
+        <div data-page="home">
+            <h1>Home Page</h1>
+            <button id="lets-go-btn" data-btn="story">เริ่มเลย!</button>
         </div>
         <div data-page="story" hidden>
-            <h1>Story Page</h1>
-            <button data-btn="quiz">Start quiz!</button>
+            <div>
+                <span>คุณตื่นขึ้นมาอยู่ในเรือลำเล็กๆท่ามกลางสายน้ำ ส่งสายตาทอดยาวผ่านไป รอบข้างคุณมีแต่ความมืดปรากฎ คุณพยายามนึกเรื่องราวที่เกิดขึ้นก่อนหน้า ในหัวคุณมีแต่ความว่างเปล่า คุณได้หันไปเห็นปลาเรืองแสงตัวหนึ่ง มันพูดได้! มันบอกให้คุณค่อยๆล่องเรือผ่านไปเจอเรื่องราวต่างๆ เพื่อทำให้คุณค่อยๆนึกตัวตนของคุณออก</span>
+            </div>
+            <button data-btn="quiz">ลุยกันเลย!</button>
         </div>
         <div data-page="quiz" hidden>
             <fieldset>
-                <legend id="question">1. What's your favorite color?</legend>
+                <legend id="question"></legend>
                 <div class="flex-column">
                     <label>
                         <input type="radio" data-choice="choice1" value="1" />
-                        <span data-label="choice1">Red</span>
+                        <span data-label="choice1"></span>
                     </label>
                     <label>
                         <input type="radio" data-choice="choice2" value="2" />
-                        <span data-label="choice2">Green</span>
+                        <span data-label="choice2"></span>
                     </label>
                     <label>
                         <input type="radio" data-choice="choice3" value="3" />
-                        <span data-label="choice3">Blue</span>
+                        <span data-label="choice3"></span>
                     </label>
                     <label>
                         <input type="radio" data-choice="choice4" value="4" />
-                        <span data-label="choice4">Yellow</span>
+                        <span data-label="choice4"></span>
+                    </label>
+                    <label>
+                        <input type="radio" data-choice="choice5" value="5" />
+                        <span data-label="choice5"></span>
+                    </label>
+                    <label>
+                        <input type="radio" data-choice="choice6" value="6" />
+                        <span data-label="choice6"></span>
                     </label>
                 </div>
             </fieldset>
+            <div id="answer-error" hidden><span class="text-danger">* กรุณาตอบให้ครบทุกข้อก่อนดูผลลัพธ์น้าาาา~</span></div>
             <button id="next-btn">Next</button>
+            <button id="submit-btn" hidden>Submit</button>
             <button id="prev-btn" hidden>Previous</button>
             <button id="clear-btn">Clear selection</button>
-            <button data-btn="landing">Home</button>
+            <button data-btn="home">Home</button>
+        </div>
+        <div data-page="result" hidden>
+            <h1 id="result-title"></h1>
+            <p id="result-description"></p>
+            <button data-btn="home">Home</button>
         </div>
     </body>
+    <script src="./js/lang.js"></script>
     <script src="./js/app.js"></script>
 </html>
