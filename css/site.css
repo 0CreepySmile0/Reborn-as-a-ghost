@@ -1,7 +1,16 @@
+@font-face {
+    font-family: 'FC';
+    src: url('../font/FC.ttf') format('truetype');
+}
+
 html, body {
     font-size: 16px;
     color: black;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'FC', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, p, a {
+    margin: 5px;
 }
 
 a {
@@ -10,4 +19,8 @@ a {
 
 [hidden] {
     display: none;
+}
+
+button {
+    font-family: 'FC', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }

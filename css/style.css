@@ -8,3 +8,21 @@
 .text-danger {
     color: red;
 }
+.title {
+    text-align: center;
+}
+.main-image {
+    height: 400px;
+    width: 400px;
+}
+.home-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.start-btn {
+    font-size: 1.5rem;
+    margin-top: 20px;
+}
