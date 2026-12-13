@@ -2,24 +2,24 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <title>Hello, World!</title>
+        <title>เกิดใหม่เป็นผี</title>
         <link rel="stylesheet" href="./css/site.css" />
         <link rel="stylesheet" href="./css/style.css" />
         <link rel="stylesheet" href="./css/util.css" />
     </head>
     <body>
         <div data-page="home">
-            <h1>Home Page</h1>
-            <button id="lets-go-btn" data-btn="story">เริ่มเลย!</button>
+            <h1>เกิดใหม่เป็นผี</h1>
+            <button id="lets-go-btn" data-btn="story">เริ่มต้น</button>
         </div>
         <div data-page="story" hidden>
             <div>
-                <span>คุณตื่นขึ้นมาอยู่ในเรือลำเล็กๆท่ามกลางสายน้ำ ส่งสายตาทอดยาวผ่านไป รอบข้างคุณมีแต่ความมืดปรากฎ คุณพยายามนึกเรื่องราวที่เกิดขึ้นก่อนหน้า ในหัวคุณมีแต่ความว่างเปล่า คุณได้หันไปเห็นปลาเรืองแสงตัวหนึ่ง มันพูดได้! มันบอกให้คุณค่อยๆล่องเรือผ่านไปเจอเรื่องราวต่างๆ เพื่อทำให้คุณค่อยๆนึกตัวตนของคุณออก</span>
+                <span>คุณตื่นขึ้นมาอยู่ในเรือลำเล็กๆท่ามกลางสายน้ำ ส่งสายตาทอดยาวผ่านไปรอบข้างคุณมีแต่ความมืดปรากฎ คุณพยายามนึกเรื่องราวที่เกิดขึ้นก่อนหน้าแต่ในหัวคุณกลับมีแต่ความว่างเปล่า คุณหันไปเห็นปลาเรืองแสงตัวหนึ่ง เขาพูดได้! เขาบอกให้คุณค่อยๆล่องเรือผ่านไปเจอเรื่องราวต่างๆเพื่อทำให้คุณค่อยๆนึกตัวตนของคุณออก</span>
             </div>
             <button data-btn="quiz">ลุยกันเลย!</button>
         </div>
         <div data-page="quiz" hidden>
-            <fieldset>
+            <fieldset> 
                 <legend id="question"></legend>
                 <div class="flex-column">
                     <label>
@@ -49,11 +49,10 @@
                 </div>
             </fieldset>
             <div id="answer-error" hidden><span class="text-danger">* กรุณาตอบให้ครบทุกข้อก่อนดูผลลัพธ์น้าาาา~</span></div>
-            <button id="next-btn">Next</button>
-            <button id="submit-btn" hidden>Submit</button>
-            <button id="prev-btn" hidden>Previous</button>
-            <button id="clear-btn">Clear selection</button>
-            <button data-btn="home">Home</button>
+            <button id="next-btn">ไปสู่ข้อต่อไป</button>
+            <button id="submit-btn" hidden>ส่งคำตอบ</button>
+            <button id="prev-btn" hidden>กลับสู่ข้อก่อนหน้า</button>
+            <button data-btn="home">กลับสู่หน้าหลัก</button>
         </div>
         <div data-page="result" hidden>
             <h1 id="result-title"></h1>

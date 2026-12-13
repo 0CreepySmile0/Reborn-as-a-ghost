@@ -2,7 +2,6 @@ const allPages = document.querySelectorAll("[data-page]");
 const allPageBtn = document.querySelectorAll("[data-btn]");
 const allChoices = document.querySelectorAll("[data-choice]");
 const allLabels = document.querySelectorAll("[data-label]");
-const clearBtn = document.getElementById("clear-btn");
 const nextBtn = document.getElementById("next-btn");
 const submitBtn = document.getElementById("submit-btn");
 const prevBtn = document.getElementById("prev-btn");
@@ -77,11 +76,6 @@ allChoices.forEach(choice => {
         allChoices.forEach(c => {c.checked = c === choice;});
         answers[questionIdx] = choice.value;
     });
-});
-
-clearBtn.addEventListener("click", () => {
-    allChoices.forEach(choice => {choice.checked = false;});
-    answers[questionIdx] = undefined;
 });
 
 nextBtn.addEventListener("click", () => {
