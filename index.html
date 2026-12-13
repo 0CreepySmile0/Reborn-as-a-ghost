@@ -2,7 +2,7 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <title>เกิดใหม่เป็นผี</title>
+        <title>Reborn as a ghost</title>
         <link rel="stylesheet" href="./css/site.css" />
         <link rel="stylesheet" href="./css/style.css" />
         <link rel="stylesheet" href="./css/util.css" />
@@ -48,16 +48,22 @@
                     </label>
                 </div>
             </fieldset>
-            <div id="answer-error" hidden><span class="text-danger">* กรุณาตอบให้ครบทุกข้อก่อนดูผลลัพธ์น้าาาา~</span></div>
+            <div id="answer-error" hidden></div>
             <button id="next-btn">ไปสู่ข้อต่อไป</button>
             <button id="submit-btn" hidden>ส่งคำตอบ</button>
             <button id="prev-btn" hidden>กลับสู่ข้อก่อนหน้า</button>
             <button data-btn="home">กลับสู่หน้าหลัก</button>
         </div>
+        <div data-page="ending" hidden>
+            <div>
+                <span>The End</span>
+            </div>
+            <button data-btn="result">ดูผลลัพธ์กัน</button>
+        </div>
         <div data-page="result" hidden>
             <h1 id="result-title"></h1>
             <p id="result-description"></p>
-            <button data-btn="home">Home</button>
+            <button data-btn="home">กลับสู่หน้าหลัก</button>
         </div>
     </body>
     <script src="./js/lang.js"></script>

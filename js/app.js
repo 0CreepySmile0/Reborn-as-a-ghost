@@ -10,7 +10,7 @@ const lang = "th";
 let questionIdx = 0;
 let translator = translation[lang];
 let items = translator.questions;
-const answers = Array(items.length).fill(undefined);
+const answers = Array(items.length).fill(null);
 
 function isLastQuestion() {
     return questionIdx === items.length - 1;
@@ -37,14 +37,14 @@ function renderPage(page) {
     });
 }
 
-function getMostFrequent(arr) {
-  if (arr.length === 0) return null;
+function getMostFrequent() {
+  if (answers.length === 0) return null;
 
   const counts = {};
-  let maxItem = arr[0];
+  let maxItem = answers[0];
   let maxCount = 0;
 
-  for (const item of arr) {
+  for (const item of answers) {
     counts[item] = (counts[item] || 0) + 1;
 
     if (counts[item] > maxCount) {
@@ -56,14 +56,17 @@ function getMostFrequent(arr) {
   return maxItem;
 }
 
-function isAllAnswer() {
-    return !(answers.some(item => item === null || item === undefined || item === ""))
+function getMissingAnswers() {
+    return answers.reduce((acc, el, index) => {
+        if (el === null) acc.push(index);
+        return acc;
+    }, []); 
 }
 
 allPageBtn.forEach(btn => {
     btn.addEventListener("click" ,(event) => {
         if (btn.dataset.btn === "home") {
-            answers.fill(undefined);
+            answers.fill(null);
             questionIdx = 0;
             renderQuestion(0);
         }
@@ -97,14 +100,16 @@ prevBtn.addEventListener("click", () => {
 });
 
 submitBtn.addEventListener("click", () => {
-    if (!isAllAnswer()) {
+    const missings = getMissingAnswers();
+    if (missings.length > 0) {
+        answerError.innerHTML = `<span class="text-danger">* กรุณาตอบข้อ ${missings.map((num) => num + 1).join(", ")} ก่อนดูผลลัพธ์น้าาาา~</span>`
         answerError.hidden = false;
         return;
     }
     let maxAnswer = translator[`max${getMostFrequent(answers)}`]
     document.getElementById("result-title").innerText = maxAnswer.title;
     document.getElementById("result-description").innerText = maxAnswer.description;
-    renderPage("result");
+    renderPage("ending");
 });
 
 renderQuestion(0);
