@@ -32,6 +32,7 @@ function renderQuestion(idx) {
 }
 
 function renderPage(page) {
+    document.getElementById("home-btn").hidden = page === "home";
     allPages.forEach(p => {
         p.hidden = page !== p.dataset.page;
     });
