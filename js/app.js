@@ -110,6 +110,7 @@ submitBtn.addEventListener("click", () => {
     let maxAnswer = translator[`max${getMostFrequent(answers)}`]
     document.getElementById("result-title").innerText = maxAnswer.title;
     document.getElementById("result-description").innerText = maxAnswer.description;
+    document.getElementById("result-img").src = maxAnswer.image
     renderPage("ending");
 });
 
