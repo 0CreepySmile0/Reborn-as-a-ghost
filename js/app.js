@@ -102,7 +102,7 @@ prevBtn.addEventListener("click", () => {
 submitBtn.addEventListener("click", () => {
     const missings = getMissingAnswers();
     if (missings.length > 0) {
-        answerError.innerHTML = `<span class="text-danger">* กรุณาตอบข้อ ${missings.map((num) => num + 1).join(", ")} ก่อนดูผลลัพธ์น้าาาา~</span>`
+        answerError.innerHTML = `<span class="text-danger">* กรุณาตอบข้อ ${missings.map((num) => num + 1).join(", ")} ก่อนส่งคำตอบน้าาาา~</span>`
         answerError.hidden = false;
         return;
     }

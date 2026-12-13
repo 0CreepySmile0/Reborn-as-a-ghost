@@ -2,3 +2,47 @@
     display: flex;
     flex-direction: column;
 }
+
+.flex {
+    display: flex;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.container {
+    margin: 0 20%;
+}
+
+.fs1-5x {
+    font-size: 1.5rem;
+}
+
+.fs1-2x {
+    font-size: 1.2rem;
+}
+
+.fs0-8x {
+    font-size: 0.8rem;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+.width-80pc {
+    width: 80%;
+}
+
+.width-100pc {
+    width: 100%;
+}
+
+.m-10 {
+    margin: 10px;
+}

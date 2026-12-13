@@ -1,26 +1,44 @@
 #hello {
     color: blue;
 }
+
 #lets-go-btn {
     background-color: #8bf2cf;
     color: rgb(143, 44, 236);
-    font-size: 1.5rem;
     margin-top: 20px;
 }
+
+.home-btn {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: black solid;
+    background-color: white;
+    color: black;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+    .home-btn:hover {
+        background-color: black;
+        color: white;
+    }
+
 .text-danger {
     color: red;
 }
-.title {
-    text-align: center;
-}
+
 .main-image {
     height: 400px;
     width: 400px;
 }
-.home-page {
+
+.page {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    height: 100%;
 }
